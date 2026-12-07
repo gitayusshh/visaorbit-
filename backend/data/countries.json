@@ -1,0 +1,822 @@
+[
+  {
+    "id": "usa",
+    "name": "United States",
+    "flag": "🇺🇸",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "A world of campuses, careers and coast-to-coast adventures.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "uk",
+    "name": "United Kingdom",
+    "flag": "🇬🇧",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Historic cities, cutting-edge research and career-led pathways.",
+    "processing": "15–25 working days",
+    "fee": 899
+  },
+  {
+    "id": "canada",
+    "name": "Canada",
+    "flag": "🇨🇦",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Four seasons, welcoming communities and globally respected education.",
+    "processing": "20–40 working days",
+    "fee": 1099
+  },
+  {
+    "id": "australia",
+    "name": "Australia",
+    "flag": "🇦🇺",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Sunlit cities, regional career hubs and research-rich campuses.",
+    "processing": "20–35 working days",
+    "fee": 1199
+  },
+  {
+    "id": "germany",
+    "name": "Germany",
+    "flag": "🇩🇪",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work",
+      "Business"
+    ],
+    "purpose": "Engineering excellence, cultural depth and Europe-wide opportunities.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "france",
+    "name": "France",
+    "flag": "🇫🇷",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Creative industries, academic life and distinctive regional travel.",
+    "processing": "15–25 working days",
+    "fee": 999
+  },
+  {
+    "id": "uae",
+    "name": "United Arab Emirates",
+    "flag": "🇦🇪",
+    "categories": [
+      "Tourist",
+      "Work",
+      "Business"
+    ],
+    "purpose": "Fast-moving business, modern lifestyles and year-round sunshine.",
+    "processing": "3–10 working days",
+    "fee": 699
+  },
+  {
+    "id": "singapore",
+    "name": "Singapore",
+    "flag": "🇸🇬",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Experience innovation and opportunity in Singapore.",
+    "processing": "10–20 working days",
+    "fee": 1099
+  },
+  {
+    "id": "japan",
+    "name": "Japan",
+    "flag": "🇯🇵",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Discover tradition, technology and talent in Japan.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "south-korea",
+    "name": "South Korea",
+    "flag": "🇰🇷",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Explore culture, creativity and career opportunities in South Korea.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "new-zealand",
+    "name": "New Zealand",
+    "flag": "🇳🇿",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Experience stunning landscapes and a vibrant culture in New Zealand.",
+    "processing": "20–35 working days",
+    "fee": 1199
+  },
+  {
+    "id": "ireland",
+    "name": "Ireland",
+    "flag": "🇮🇪",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Discover history, culture and opportunities in Ireland.",
+    "processing": "15–25 working days",
+    "fee": 999
+  },
+  {
+    "id": "italy",
+    "name": "Italy",
+    "flag": "🇮🇹",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Explore art, history and career opportunities in Italy.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "spain",
+    "name": "Spain",
+    "flag": "🇪🇸",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Experience culture, language and opportunities in Spain.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "portugal",
+    "name": "Portugal",
+    "flag": "🇵🇹",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Discover history, culture and career opportunities in Portugal.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "netherlands",
+    "name": "Netherlands",
+    "flag": "🇳🇱",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Explore innovation, culture and opportunities in the Netherlands.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "belgium",
+    "name": "Belgium",
+    "flag": "🇧🇪",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Experience culture, politics and career opportunities in Belgium.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "sweden",
+    "name": "Sweden",
+    "flag": "🇸🇪",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Discover innovation, culture and opportunities in Sweden.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "norway",
+    "name": "Norway",
+    "flag": "🇳🇴",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Experience stunning nature and a vibrant culture in Norway.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "finland",
+    "name": "Finland",
+    "flag": "🇫🇮",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Explore education, technology and career opportunities in Finland.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "denmark",
+    "name": "Denmark",
+    "flag": "🇩🇰",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Discover design, culture and opportunities in Denmark.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "austria",
+    "name": "Austria",
+    "flag": "🇦🇹",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Experience history, culture and career opportunities in Austria.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "switzerland",
+    "name": "Switzerland",
+    "flag": "🇨🇭",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Explore finance, diplomacy and career opportunities in Switzerland.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "czech-republic",
+    "name": "Czech Republic",
+    "flag": "🇨🇿",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Discover history, culture and opportunities in the Czech Republic.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "hungary",
+    "name": "Hungary",
+    "flag": "🇭🇺",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Experience history, culture and career opportunities in Hungary.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "poland",
+    "name": "Poland",
+    "flag": "🇵🇱",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Explore history, culture and opportunities in Poland.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "slovakia",
+    "name": "Slovakia",
+    "flag": "🇸🇰",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Discover history, culture and career opportunities in Slovakia.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "slovenia",
+    "name": "Slovenia",
+    "flag": "🇸🇮",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Experience nature, culture and opportunities in Slovenia.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "croatia",
+    "name": "Croatia",
+    "flag": "🇭🇷",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Explore history, culture and career opportunities in Croatia.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "serbia",
+    "name": "Serbia",
+    "flag": "🇷🇸",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Discover history, culture and opportunities in Serbia.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "romania",
+    "name": "Romania",
+    "flag": "🇷🇴",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Experience history, culture and career opportunities in Romania.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "bulgaria",
+    "name": "Bulgaria",
+    "flag": "🇧🇬",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Explore history, culture and opportunities in Bulgaria.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "moldova",
+    "name": "Moldova",
+    "flag": "🇲🇩",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Discover history, culture and career opportunities in Moldova.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "ukraine",
+    "name": "Ukraine",
+    "flag": "🇺🇦",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Experience history, culture and opportunities in Ukraine.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "belarus",
+    "name": "Belarus",
+    "flag": "🇧🇾",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Explore history, culture and career opportunities in Belarus.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "kazakhstan",
+    "name": "Kazakhstan",
+    "flag": "🇰🇿",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Discover history, culture and opportunities in Kazakhstan.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "uzbekistan",
+    "name": "Uzbekistan",
+    "flag": "🇺🇿",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Experience history, culture and career opportunities in Uzbekistan.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "turkey",
+    "name": "Turkey",
+    "flag": "🇹🇷",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Explore history, culture and opportunities in Turkey.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "jordan",
+    "name": "Jordan",
+    "flag": "🇯🇴",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Discover history, culture and career opportunities in Jordan.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "lebanon",
+    "name": "Lebanon",
+    "flag": "🇱🇧",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Experience history, culture and opportunities in Lebanon.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "israel",
+    "name": "Israel",
+    "flag": "🇮🇱",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Explore history, culture and career opportunities in Israel.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "saudi-arabia",
+    "name": "Saudi Arabia",
+    "flag": "🇸🇦",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Discover history, culture and opportunities in Saudi Arabia.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "qatar",
+    "name": "Qatar",
+    "flag": "🇶🇦",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Experience history, culture and career opportunities in Qatar.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "bahrain",
+    "name": "Bahrain",
+    "flag": "🇧🇭",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Explore history, culture and opportunities in Bahrain.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "kuwait",
+    "name": "Kuwait",
+    "flag": "🇰🇼",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Discover history, culture and career opportunities in Kuwait.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "oman",
+    "name": "Oman",
+    "flag": "🇴🇲",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Experience history, culture and opportunities in Oman.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "yemen",
+    "name": "Yemen",
+    "flag": "🇾🇪",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Explore history, culture and career opportunities in Yemen.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "iraq",
+    "name": "Iraq",
+    "flag": "🇮🇶",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Discover history, culture and opportunities in Iraq.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "syria",
+    "name": "Syria",
+    "flag": "🇸🇾",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Experience history, culture and career opportunities in Syria.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "afghanistan",
+    "name": "Afghanistan",
+    "flag": "🇦🇫",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Explore history, culture and opportunities in Afghanistan.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "pakistan",
+    "name": "Pakistan",
+    "flag": "🇵🇰",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Discover history, culture and career opportunities in Pakistan.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "bangladesh",
+    "name": "Bangladesh",
+    "flag": "🇧🇩",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Experience history, culture and opportunities in Bangladesh.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "nepal",
+    "name": "Nepal",
+    "flag": "🇳🇵",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Explore history, culture and career opportunities in Nepal.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "bhutan",
+    "name": "Bhutan",
+    "flag": "🇧🇹",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Discover history, culture and opportunities in Bhutan.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "maldives",
+    "name": "Maldives",
+    "flag": "🇲🇻",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Experience history, culture and career opportunities in Maldives.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "sri-lanka",
+    "name": "Sri Lanka",
+    "flag": "🇱🇰",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Explore history, culture and opportunities in Sri Lanka.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "malaysia",
+    "name": "Malaysia",
+    "flag": "🇲🇾",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Discover history, culture and career opportunities in Malaysia.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "brunei",
+    "name": "Brunei",
+    "flag": "🇧🇳",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Experience history, culture and opportunities in Brunei.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "vietnam",
+    "name": "Vietnam",
+    "flag": "🇻🇳",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Explore history, culture and career opportunities in Vietnam.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "thailand",
+    "name": "Thailand",
+    "flag": "🇹🇭",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Discover history, culture and opportunities in Thailand.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "laos",
+    "name": "Laos",
+    "flag": "🇱🇦",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Experience history, culture and career opportunities in Laos.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "cambodia",
+    "name": "Cambodia",
+    "flag": "🇰🇭",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Explore history, culture and opportunities in Cambodia.",
+    "processing": "15–30 working days",
+    "fee": 999
+  },
+  {
+    "id": "myanmar",
+    "name": "Myanmar",
+    "flag": "🇲🇲",
+    "categories": [
+      "Tourist",
+      "Student",
+      "Work"
+    ],
+    "purpose": "Discover history, culture and career opportunities in Myanmar.",
+    "processing": "15–30 working days",
+    "fee": 999
+  }
+]
