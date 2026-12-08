@@ -1,4 +1,11 @@
-const BASE_URL = (import.meta.env.VITE_API_URL || "http://localhost:5001/api").replace(/\/$/, "");
+// const BASE_URL = (import.meta.env.VITE_API_URL || "http://localhost:5001/api").replace(/\/$/, "");
+
+const BASE_URL = (
+  import.meta.env.VITE_API_URL ||
+  "https://visaorbit-backend.onrender.com/api"
+).trim().replace(/\/+$/, "");
+
+console.log("Backend API URL:", BASE_URL);
 
 export function isAdminUser(user) {
   return user?.role === "admin";
