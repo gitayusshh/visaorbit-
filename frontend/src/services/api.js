@@ -4,25 +4,76 @@ export function isAdminUser(user) {
   return user?.role === "admin";
 }
 
+// async function apiRequest(endpoint, options = {}) {
+//   const token = options.token ?? localStorage.getItem("token");
+//   const headers = {
+//     ...(options.body instanceof FormData ? {} : { "Content-Type": "application/json" }),
+//     ...options.headers,
+//   };
+//   delete options.token;
+//   if (token) headers.Authorization = `Bearer ${token}`;
+
+//   let response;
+//   try {
+//     response = await fetch(`${BASE_URL}${endpoint}`, { ...options, headers });
+//   } catch {
+//     throw new Error("Cannot connect to VisaConnect API. Check that backend is running on port 5001.");
+//   }
+//   const data = await response.json().catch(() => ({}));
+//   if (!response.ok) throw new Error(data.message || data.error || `Request failed (${response.status})`);
+//   return data;
+// }
+
+
+
 async function apiRequest(endpoint, options = {}) {
   const token = options.token ?? localStorage.getItem("token");
+
   const headers = {
-    ...(options.body instanceof FormData ? {} : { "Content-Type": "application/json" }),
+    ...(options.body instanceof FormData
+      ? {}
+      : { "Content-Type": "application/json" }),
     ...options.headers,
   };
+
   delete options.token;
-  if (token) headers.Authorization = `Bearer ${token}`;
+
+  if (token) {
+    headers.Authorization = `Bearer ${token}`;
+  }
+
+  const url = `${BASE_URL}${endpoint}`;
+
+  console.log("API Request:", url);
 
   let response;
+
   try {
-    response = await fetch(`${BASE_URL}${endpoint}`, { ...options, headers });
-  } catch {
-    throw new Error("Cannot connect to VisaConnect API. Check that backend is running on port 5001.");
+    response = await fetch(url, {
+      ...options,
+      headers,
+    });
+  } catch (error) {
+    console.error("API Connection Error:", error);
+
+    throw new Error(
+      `Cannot connect to VisaConnect API: ${error.message}`
+    );
   }
+
   const data = await response.json().catch(() => ({}));
-  if (!response.ok) throw new Error(data.message || data.error || `Request failed (${response.status})`);
+
+  if (!response.ok) {
+    throw new Error(
+      data.message ||
+      data.error ||
+      `Request failed (${response.status})`
+    );
+  }
+
   return data;
 }
+
 
 export const registerUser = (user) => apiRequest("/auth/register", {
   method: "POST", body: JSON.stringify(user),
